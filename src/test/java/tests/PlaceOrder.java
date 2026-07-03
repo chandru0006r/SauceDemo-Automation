@@ -22,7 +22,7 @@ public class PlaceOrder extends Base {
 
         try {
             LoginPage login = new LoginPage(driver,test);
-            login.validateLogin("standard_use", "secret_sauce");
+            login.validateLogin("standard_user", "secret_sauce");
 
             SelectProduct product = new SelectProduct(driver,test);
             product.selectProduct();

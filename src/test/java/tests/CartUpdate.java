@@ -17,53 +17,84 @@ import utils.Reporter;
 
 public class CartUpdate extends Base {
 
-	@Test
-	public void validateCartCheckoutFlow() throws Exception {
+    @Test
+    public void validateCartCheckoutFlow() throws Exception {
 
-		ExtentTest test = extReports.createTest("Cart Checkout Flow");
+        ExtentTest test =
+                extReports.createTest("Cart Update Flow");
 
-		try {
+        try {
 
-			// Login
-			LoginPage login = new LoginPage(driver, test);
-			login.validateLogin("standard_user", "secret_sauce");
+            // Login
+            LoginPage login = new LoginPage(driver, test);
+            login.validateLogin("standard_user", "secret_sauce");
 
-			// Assertion - Products page displayed
-			Assert.assertEquals(driver.findElement(Locators.title).getText(), "Products");
-			test.log(Status.PASS, "Products page displayed successfully");
+            Assert.assertEquals(
+                    driver.findElement(Locators.title).getText(),
+                    "Products");
 
-			// Select Product
-			SelectProduct product = new SelectProduct(driver, test);
-			product.selectProduct();
+            test.log(Status.PASS,
+                    "Products page displayed successfully");
 
-			// Add Product to Cart
-			AddtoCart cart = new AddtoCart(driver, test);
-			cart.addtoCart();
+            // Product 1
+            SelectProduct product = new SelectProduct(driver, test);
+            product.selectProduct();
 
-			cart.clickCartIcon();
+            AddtoCart cart = new AddtoCart(driver, test);
+            cart.addtoCart();
 
-			// Checkout
-			Checkout checkout = new Checkout(driver, test);
-			checkout.checkout();
+            driver.navigate().back();
 
-			// Customer Information
-			CustomerInfromationPage customerInfo = new CustomerInfromationPage(driver, test);
+            // Product 2
+            product.selectSecondProduct();
 
-			customerInfo.infromationDetails("Raja", "Rajan", "621716");
+            cart.addtoCart();
 
-			// Assertion - Continue button worked
-			Assert.assertTrue(driver.getCurrentUrl().contains("checkout-step-two"));
+            // Open Cart
+            cart.clickCartIcon();
 
-			test.log(Status.PASS, "User successfully navigated to Checkout Overview Page");
+            // Remove one product
+            cart.removeProduct();
 
-			// Final Screenshot for Test Case
-			Reporter.generateReport(driver, test, Status.PASS, "Cart Checkout Flow completed successfully");
+            test.log(Status.PASS,
+                    "One product removed from cart successfully");
 
-		} catch (Exception e) {
+            // Checkout
+            Checkout checkout = new Checkout(driver, test);
+            checkout.checkout();
 
-			Reporter.generateReport(driver, test, Status.FAIL, "Cart Checkout Flow Failed: " + e.getMessage());
+            // Customer Information
+            CustomerInfromationPage customerInfo =
+                    new CustomerInfromationPage(driver, test);
 
-			throw e;
-		}
-	}
+            customerInfo.infromationDetails(
+                    "Raja",
+                    "Rajan",
+                    "621716"
+            );
+
+            Assert.assertTrue(
+                    driver.getCurrentUrl()
+                            .contains("checkout-step-two"));
+
+            test.log(Status.PASS,
+                    "User successfully navigated to Checkout Overview Page");
+
+            Reporter.generateReport(
+                    driver,
+                    test,
+                    Status.PASS,
+                    "Cart Update Flow completed successfully");
+
+        } catch (Exception e) {
+
+            Reporter.generateReport(
+                    driver,
+                    test,
+                    Status.FAIL,
+                    "Cart Update Flow Failed: " + e.getMessage());
+
+            throw e;
+        }
+    }
 }

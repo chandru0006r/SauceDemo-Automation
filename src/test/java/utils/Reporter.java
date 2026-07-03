@@ -22,7 +22,7 @@ public class Reporter {
 			extTest.log(status, stepMessage);
 		}else if(status.equals(Status.FAIL)) {
 			System.out.println("The step: " + stepMessage + " is failed");
-			String screenShotName = getScreenshot(driver, "Login_Failure");
+			String screenShotName = getScreenshot(driver, "Test_Failure");
 			extTest.log(status, stepMessage, MediaEntityBuilder.createScreenCaptureFromPath("../"+screenShotName).build());
 		}
 	}

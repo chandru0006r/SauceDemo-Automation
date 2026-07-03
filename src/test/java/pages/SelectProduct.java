@@ -40,4 +40,14 @@ public class SelectProduct {
             throw e;
         }
     }
+    
+
+public void selectSecondProduct() {
+
+    drive.findElement(Locators.secondProduct).click();
+
+    test.log(Status.PASS,
+            "Second product selected successfully");
+}
+
 }

@@ -1,302 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="8" passed="6" failed="2" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-07-03T11:29:07 IST" name="Suite" finished-at="2026-07-03T11:29:57 IST" duration-ms="50540">
+  <suite started-at="2026-07-03T12:28:46 IST" name="Default suite" finished-at="2026-07-03T12:28:50 IST" duration-ms="4137">
     <groups>
     </groups>
-    <test started-at="2026-07-03T11:29:07 IST" name="Test" finished-at="2026-07-03T11:29:57 IST" duration-ms="50540">
-      <class name="tests.PlaceOrder">
-        <test-method is-config="true" signature="setupReport()[pri:0, instance:tests.PlaceOrder@3e6ef8ad]" started-at="2026-07-03T11:29:06 IST" name="setupReport" finished-at="2026-07-03T11:29:07 IST" duration-ms="260" status="PASS">
+    <test started-at="2026-07-03T12:28:46 IST" name="Default test" finished-at="2026-07-03T12:28:50 IST" duration-ms="4137">
+      <class name="tests.CartUpdate">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:tests.CartUpdate@55b53d44]" started-at="2026-07-03T12:28:46 IST" name="setupReport" finished-at="2026-07-03T12:28:46 IST" duration-ms="218" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setupReport -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PlaceOrder@3e6ef8ad]" started-at="2026-07-03T11:29:07 IST" name="setup" finished-at="2026-07-03T11:29:12 IST" duration-ms="5761" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartUpdate@55b53d44]" started-at="2026-07-03T12:28:46 IST" name="setup" finished-at="2026-07-03T12:28:49 IST" duration-ms="2298" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="testPlaceOrderFlow()[pri:0, instance:tests.PlaceOrder@3e6ef8ad]" started-at="2026-07-03T11:29:12 IST" name="testPlaceOrderFlow" finished-at="2026-07-03T11:29:26 IST" duration-ms="14053" status="FAIL">
-          <exception class="java.lang.RuntimeException">
-            <message>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //span[@class = 'title' and text()='Products'] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.38.0', revision: '6b412e825c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\SEC\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61207}, goog:processID: 26376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61207/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c5cede644546658f19361a7031ed3118]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.RuntimeException: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //span[@class = 'title' and text()='Products'] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.38.0', revision: '6b412e825c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\SEC\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61207}, goog:processID: 26376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61207/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c5cede644546658f19361a7031ed3118
-at pages.LoginPage.validateLogin(LoginPage.java:53)
-at tests.PlaceOrder.testPlaceOrderFlow(PlaceOrder.java:25)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
-Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //span[@class = 'title' and text()='Products'] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.38.0', revision: '6b412e825c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\SEC\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61207}, goog:processID: 26376, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61207/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: c5cede644546658f19361a7031ed3118
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-at pages.LoginPage.validateLogin(LoginPage.java:41)
-... 17 more
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.RuntimeException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testPlaceOrderFlow -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.PlaceOrder@3e6ef8ad]" started-at="2026-07-03T11:29:26 IST" name="tearDown" finished-at="2026-07-03T11:29:27 IST" duration-ms="463" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="flushReport()[pri:0, instance:tests.PlaceOrder@3e6ef8ad]" started-at="2026-07-03T11:29:57 IST" name="flushReport" finished-at="2026-07-03T11:29:57 IST" duration-ms="275" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- flushReport -->
-      </class> <!-- tests.PlaceOrder -->
-      <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:08 IST" name="setup" finished-at="2026-07-03T11:29:15 IST" duration-ms="6878" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:15 IST" name="testLogin" data-provider="loginData" finished-at="2026-07-03T11:29:18 IST" duration-ms="2882" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[standard_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:18 IST" name="tearDown" finished-at="2026-07-03T11:29:20 IST" duration-ms="1937" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:20 IST" name="setup" finished-at="2026-07-03T11:29:25 IST" duration-ms="5319" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:25 IST" name="testLogin" data-provider="loginData" finished-at="2026-07-03T11:29:27 IST" duration-ms="2487" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[problem_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:27 IST" name="tearDown" finished-at="2026-07-03T11:29:28 IST" duration-ms="234" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:28 IST" name="setup" finished-at="2026-07-03T11:29:31 IST" duration-ms="3352" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:31 IST" name="testLogin" data-provider="loginData" finished-at="2026-07-03T11:29:37 IST" duration-ms="5673" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[performance_glitch_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:37 IST" name="tearDown" finished-at="2026-07-03T11:29:37 IST" duration-ms="205" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:37 IST" name="setup" finished-at="2026-07-03T11:29:40 IST" duration-ms="3542" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:40 IST" name="testLogin" data-provider="loginData" finished-at="2026-07-03T11:29:41 IST" duration-ms="552" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[error_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Valid]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:41 IST" name="tearDown" finished-at="2026-07-03T11:29:41 IST" duration-ms="233" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:41 IST" name="setup" finished-at="2026-07-03T11:29:44 IST" duration-ms="3183" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="testLogin(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:44 IST" name="testLogin" data-provider="loginData" finished-at="2026-07-03T11:29:55 IST" duration-ms="10822" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[invalid_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Invalid]]>
-              </value>
-            </param>
-          </params>
-          <exception class="java.lang.RuntimeException">
-            <message>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //span[@class = 'title' and text()='Products'] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.38.0', revision: '6b412e825c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\SEC\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50388}, goog:processID: 26808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50388/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 9e3622480544323d8e328bca572c5a4e]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.RuntimeException: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //span[@class = 'title' and text()='Products'] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.38.0', revision: '6b412e825c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\SEC\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50388}, goog:processID: 26808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50388/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 9e3622480544323d8e328bca572c5a4e
-at pages.LoginPage.validateLogin(LoginPage.java:53)
-at tests.LoginTest.testLogin(LoginTest.java:38)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
-at org.testng.internal.thread.graph.TestNGFutureTask.run(TestNGFutureTask.java:22)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
-at java.base/java.lang.Thread.run(Thread.java:1583)
-Caused by: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //span[@class = 'title' and text()='Products'] (tried for 10 second(s) with 500 milliseconds interval)
-Build info: version: '4.38.0', revision: '6b412e825c'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.11'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\SEC\AppData\Local\...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50388}, goog:processID: 26808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50388/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 9e3622480544323d8e328bca572c5a4e
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
-at pages.LoginPage.validateLogin(LoginPage.java:41)
-... 17 more
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.RuntimeException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@2cd2a21f]" started-at="2026-07-03T11:29:55 IST" name="tearDown" finished-at="2026-07-03T11:29:57 IST" duration-ms="1824" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.LoginTest -->
-      <class name="tests.CartUpdate">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CartUpdate@2e55dd0c]" started-at="2026-07-03T11:29:07 IST" name="setup" finished-at="2026-07-03T11:29:12 IST" duration-ms="5785" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="validateCartCheckoutFlow()[pri:0, instance:tests.CartUpdate@2e55dd0c]" started-at="2026-07-03T11:29:12 IST" name="validateCartCheckoutFlow" finished-at="2026-07-03T11:29:24 IST" duration-ms="11732" status="PASS">
+        <test-method signature="validateCartCheckoutFlow()[pri:0, instance:tests.CartUpdate@55b53d44]" started-at="2026-07-03T12:28:49 IST" name="validateCartCheckoutFlow" finished-at="2026-07-03T12:28:50 IST" duration-ms="1611" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validateCartCheckoutFlow -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartUpdate@2e55dd0c]" started-at="2026-07-03T11:29:24 IST" name="tearDown" finished-at="2026-07-03T11:29:26 IST" duration-ms="1931" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartUpdate@55b53d44]" started-at="2026-07-03T12:28:50 IST" name="tearDown" finished-at="2026-07-03T12:28:50 IST" duration-ms="194" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:tests.CartUpdate@55b53d44]" started-at="2026-07-03T12:28:51 IST" name="flushReport" finished-at="2026-07-03T12:28:51 IST" duration-ms="253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
       </class> <!-- tests.CartUpdate -->
-      <class name="tests.CheckoutValidationMissingInfo">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.CheckoutValidationMissingInfo@74455848]" started-at="2026-07-03T11:29:07 IST" name="setup" finished-at="2026-07-03T11:29:12 IST" duration-ms="5323" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="validateCheckoutMissingInfo()[pri:0, instance:tests.CheckoutValidationMissingInfo@74455848]" started-at="2026-07-03T11:29:12 IST" name="validateCheckoutMissingInfo" finished-at="2026-07-03T11:29:26 IST" duration-ms="13980" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- validateCheckoutMissingInfo -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckoutValidationMissingInfo@74455848]" started-at="2026-07-03T11:29:26 IST" name="tearDown" finished-at="2026-07-03T11:29:27 IST" duration-ms="684" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- tests.CheckoutValidationMissingInfo -->
-    </test> <!-- Test -->
-  </suite> <!-- Suite -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
 </testng-results>
