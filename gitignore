@@ -1,0 +1,10 @@
+target/
+test-output/
+reports/
+Screenshots/
+*.log
+.classpath
+.project
+.settings*
+bin/
+
